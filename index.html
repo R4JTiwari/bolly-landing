@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bolly Clarify Shampoo – From root to shine. Knock out flakes with our revolutionary haircare formula. Journey into the wonderful world of shampoo." />
+  <title>Bolly – Clarify Shampoo | From Root to Shine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" id="nav-logo" aria-label="Bolly Home">bolly</a>
+
+      <!-- Center Nav Links -->
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <div class="nav-pill">
+          <a href="#" class="nav-item active" id="nav-shop">Shop <span class="nav-plus">+</span></a>
+          <a href="#" class="nav-item" id="nav-about">About</a>
+          <a href="#" class="nav-item" id="nav-blog">Blog</a>
+          <a href="#" class="nav-item" id="nav-contact">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Cart -->
+      <div class="nav-cart" id="nav-cart">
+        <span class="cart-label">Cart</span>
+        <button class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#" class="mobile-nav-item" id="m-shop">Shop</a>
+      <a href="#" class="mobile-nav-item" id="m-about">About</a>
+      <a href="#" class="mobile-nav-item" id="m-blog">Blog</a>
+      <a href="#" class="mobile-nav-item" id="m-contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <main class="hero" id="hero">
+
+    <!-- Background gradient blobs -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Left Content -->
+    <div class="hero-left" id="hero-left">
+      <div class="tag-row" id="tag-row">
+        <span class="tag-text">FROM ROOT</span>
+        <span class="tag-badge">TO SHINE</span>
+      </div>
+
+      <h1 class="hero-headline" id="hero-headline">
+        <span class="headline-line">KNOCK</span>
+        <span class="headline-line">OUT</span>
+        <span class="headline-line">FLAKES</span>
+      </h1>
+    </div>
+
+    <!-- Center: 3D Bottle -->
+    <div class="hero-center" id="hero-center">
+      <div class="bottle-wrapper" id="bottle-wrapper">
+        <canvas id="bottle-canvas" aria-label="Interactive 3D Bolly shampoo bottle – drag to rotate"></canvas>
+        <div class="drag-hint" id="drag-hint">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/>
+          </svg>
+          Drag to rotate
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Content -->
+    <div class="hero-right" id="hero-right">
+      <p class="hero-desc" id="hero-desc">
+        Journey in to the <br/>
+        <em>wonderful</em> world of<br/>
+        shampoo
+      </p>
+      <a href="#" class="explore-btn" id="explore-btn">
+        <span>EXPLORE MORE</span>
+        <span class="explore-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="features" id="features">
+    <div class="features-container">
+      <div class="feature-card" id="feat-1">
+        <div class="feature-icon">🌿</div>
+        <h3 class="feature-title">Natural Ingredients</h3>
+        <p class="feature-desc">Crafted with botanical extracts that nourish from root to tip for visibly healthier hair.</p>
+      </div>
+      <div class="feature-card" id="feat-2">
+        <div class="feature-icon">✨</div>
+        <h3 class="feature-title">Anti-Dandruff</h3>
+        <p class="feature-desc">Our clinically proven formula eliminates flakes and keeps your scalp balanced and fresh.</p>
+      </div>
+      <div class="feature-card" id="feat-3">
+        <div class="feature-icon">💜</div>
+        <h3 class="feature-title">Clarifying Cleanse</h3>
+        <p class="feature-desc">Deep-cleansing action removes build-up while preserving your hair's natural moisture barrier.</p>
+      </div>
+      <div class="feature-card" id="feat-4">
+        <div class="feature-icon">🔬</div>
+        <h3 class="feature-title">Dermatologist Tested</h3>
+        <p class="feature-desc">Safe for all hair types. Developed with leading dermatologists for optimal scalp health.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== THREE.JS SCRIPT ========== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
